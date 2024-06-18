@@ -1,4 +1,1 @@
-
-
-03-01 在 Fcitx 輸入法平台安裝
-03-02 在 iBus 輸入法平台安裝
+在 Ubuntu / LinuxMing / DeepIn / ArchLinux... 作業系統的 Fcitx(小企鵝) 輸入法平台安裝【中州韻】輸入法。
