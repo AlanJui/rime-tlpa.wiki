@@ -61,4 +61,4 @@ switcher:
 
 重新啟動 RIME 輸入法平台，以便 RIME 設定檔的變更能夠立即生效，以便啟用 rime-tlpa 輸入法。
 
-
+![Restart Fcitx 5](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Fcitx_Restart.png)
