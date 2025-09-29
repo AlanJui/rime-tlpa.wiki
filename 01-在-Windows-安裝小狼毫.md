@@ -10,7 +10,7 @@
 1. 開啟瀏覽器，進入官方下載頁：
    [Rime 官方下載頁 (GitHub Releases)](https://github.com/rime/weasel/releases)
 
-![下載小狼毫輸入法](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_001.png)
+![下載小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_001.png)
 
 2. 找到最新版本，例如：
    `weasel-x.x.x-installer.exe`
@@ -25,7 +25,7 @@
 1. **執行安裝檔**
    在下載的檔案上 **雙擊滑鼠左鍵**。
 
-![下載小狼毫輸入法](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_002.png)
+![下載小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_002.png)
 
 2. **允許安裝**
    若 Windows 跳出「是否允許此應用對您的裝置進行變更？」，請選擇 **是**。
@@ -44,25 +44,25 @@
 1. **打開設定**
    `開始功能表 → 設定 → 時間與語言 → 語言與地區`
 
-![進入設定功能](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_003.png)
+![進入設定功能](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_003.png)
 
 2. **選擇語言**
    在「慣用語言」中找到「繁體中文（台灣）」或「簡體中文（中華人民共和國）」。
 
-![在繁體中文輸入新增小狼毫輸入法](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_004.png)
+![在繁體中文輸入新增小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_004.png)
 
 3. **新增輸入法**
    - 點選 **選項**
    - 在輸入法清單中點選 **新增鍵盤**
    - 選擇 **小狼毫輸入法**（Weasel Input Method）
 
-![新增小狼毫鍵盤](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_005.png)
+![新增小狼毫鍵盤](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_005.png)
 
 4. **切換輸入法**
    - 使用 **Win + Space** 或 **Ctrl + Shift** 即可切換輸入法。
    - 輸入法列會顯示「中」或「EN」，切換時可見「小狼毫」標示。
 
-![新增小狼毫鍵盤](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_006.png)
+![新增小狼毫鍵盤](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_006.png)
 
 ---
 
@@ -77,7 +77,7 @@
 - **設定選單**：
   在輸入狀態下，按 **Ctrl + `（鍵盤左上角 Esc 下方的鍵）**，即可開啟設定選單。
 
-![在小狼毫切換輸入法](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_008.png)
+![在小狼毫切換輸入法](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_008.png)
 
 ---
 
@@ -91,7 +91,7 @@
    %AppData%\Rime
    ```
 
-![小狼毫設定檔目錄路徑](http://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_007.png)
+![小狼毫設定檔目錄路徑](https://github.com/AlanJui/rime-tlpa/docs/static/img/Weasel_Install_007.png)
 
 2. 編輯檔案：
    - `default.custom.yaml` → 系統設定
