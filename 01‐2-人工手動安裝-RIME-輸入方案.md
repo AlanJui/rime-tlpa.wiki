@@ -14,4 +14,15 @@ PS C:\Users\AlanJui> cp C:\Users\AlanJui\Downloads\rime-tlpa-all-v0.1\*.yaml C:\
 
 <img  alt="2025-10-04_14-35-05" src="https://github.com/user-attachments/assets/9c62da7d-9b49-439b-a196-aaf99e8aabe2" />
 
+4. 使用文字編輯器，進行安裝設定。
+
+```PowerShell
+PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\Rime\default.custom.yaml
+```
+
+**【完成設定結果】：**
+
+<img  alt="2025-10-04_14-44-10" src="https://github.com/user-attachments/assets/b6382127-ab01-4ce3-8ea3-3689e9ad256e" />
+
+
 
