@@ -24,7 +24,7 @@ PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\R
 
 <img  alt="2025-10-04_14-44-10" src="https://github.com/user-attachments/assets/b6382127-ab01-4ce3-8ea3-3689e9ad256e" />
 
-5. 重新啟動【小狼毫輸入法】。
+5. 透過【重新部署】指令，重新啟動【小狼毫輸入法】。
 
 <img alt="2025-10-04_14-51-21" src="https://github.com/user-attachments/assets/b20e640d-8e9e-42d9-aa8b-dd9fa30a1966" />
 
