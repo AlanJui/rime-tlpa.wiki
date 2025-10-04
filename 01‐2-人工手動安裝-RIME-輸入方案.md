@@ -31,7 +31,7 @@ PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\R
 
 **【輸入方案檔案與schema_id對照表】：**
 
-<img width="1165" height="324" alt="2025-10-04_19-36-32" src="https://github.com/user-attachments/assets/459544b5-4ac2-4f0c-8d18-7cc5e6ae4a25" />
+<img alt="2025-10-04_19-36-32" src="https://github.com/user-attachments/assets/459544b5-4ac2-4f0c-8d18-7cc5e6ae4a25" />
 
 **【完成設定結果】：**
 
