@@ -3,7 +3,7 @@
 1. 下載【輸入法發行套件】。
 ![alt](https://github.com/AlanJui/rime-tlpa/raw/main/docs/static/img/github_release.png)
 
-2. 將【輸入法發行套件】解壓縮。
+2. 將【輸入法發行套件】ZIP 解壓縮。
 <img  alt="2025-10-04_14-23-21" src="https://github.com/user-attachments/assets/e8df384f-7489-4af0-beae-217fc1dd57f7" />
 
 3. 將本專案産出之輸入方案複製到【小狼毫輸入法輸入方案設定目錄】
