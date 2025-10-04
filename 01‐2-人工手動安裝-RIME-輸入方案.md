@@ -3,6 +3,17 @@
 1. 下載【輸入法發行套件】。
 ![alt](https://github.com/AlanJui/rime-tlpa/raw/main/docs/static/img/github_release.png)
 
+
+![發行套件包](https://github.com/AlanJui/rime-tlpa/raw/main/docs/static/img/github_release.png)
+
+   1. rime-tlpa-all-v0.1.zip: 專案産出之所有輸入法
+   2. rime-tlpa-bp-v0.1.zip: 漢字庫採【閩拼方案】拼音系統之輸入法
+   3. rime-tlpa-tlpa-v0.1.zip: 漢字庫採【台語拼音】拼音系統之輸入法
+   4. rime-tlpa-zu2-v0.1.zip: 漢字庫採【台語注音二式】拼音系統之輸入法
+
+![輸入法建構項目配置表](https://github.com/AlanJui/rime-tlpa/raw/main/docs/static/img/%E8%BC%B8%E5%85%A5%E6%B3%95%E5%BB%BA%E6%A7%8B%E9%A0%85%E7%9B%AE%E9%85%8D%E7%BD%AE%E8%A1%A8.png)
+
+
 2. 將【輸入法發行套件】ZIP 解壓縮。
 <img  alt="2025-10-04_14-23-21" src="https://github.com/user-attachments/assets/e8df384f-7489-4af0-beae-217fc1dd57f7" />
 
