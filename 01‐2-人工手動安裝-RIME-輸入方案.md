@@ -20,6 +20,10 @@ PS C:\Users\AlanJui> cp C:\Users\AlanJui\Downloads\rime-tlpa-all-v0.1\*.yaml C:\
 PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\Rime\default.custom.yaml
 ```
 
+**【輸入方案檔案與schema_id對照表】：**
+
+<img alt="2025-10-04_15-15-06" src="https://github.com/user-attachments/assets/e04914f4-a7ef-43c5-a7d4-aa93f7b41b19" />
+
 **【完成設定結果】：**
 
 <img  alt="2025-10-04_14-44-10" src="https://github.com/user-attachments/assets/b6382127-ab01-4ce3-8ea3-3689e9ad256e" />
