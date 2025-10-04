@@ -26,8 +26,7 @@ PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\R
 
 5. 重新啟動【小狼毫輸入法】。
 
-<img alt="2025-10-04_14-51-21" src="https://github.com/user-attachments/assets/680beb30-b8c1-404a-913c-09509a00e1b7" />
+<img alt="2025-10-04_14-51-21" src="https://github.com/user-attachments/assets/b20e640d-8e9e-42d9-aa8b-dd9fa30a1966" />
 
-<img alt="2025-10-04_14-52-03" src="https://github.com/user-attachments/assets/aa30308d-accb-4a20-b5b0-47f7f4571111" />
 
 
