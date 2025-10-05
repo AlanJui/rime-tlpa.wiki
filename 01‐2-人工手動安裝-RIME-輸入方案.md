@@ -2,6 +2,7 @@
 
 1. 下載[【輸入法發行套件】](https://github.com/AlanJui/rime-tlpa/releases)。
 
+
 ![發行套件包](https://github.com/AlanJui/rime-tlpa/raw/main/docs/static/img/github_release.png)
 
    1. rime-tlpa-all-v0.1.zip: 專案産出之所有輸入法
