@@ -13,7 +13,7 @@
 PS C:\Users\AlanJui> nvim C:\Users\《使用者登入帳號》\AppData\Roaming\Rime\default.custom.yaml
 ```
 
-**【完成設定結果】：**
+**【設定檔內容】：**
 
 ```Bash
 customization:
@@ -46,10 +46,11 @@ patch:
     - { schema: bp_hong_im } # 閩拼方案輸入法
 ```
 
-<img alt="image" src="https://github.com/user-attachments/assets/3e7da02d-b2b9-4e3b-8b2a-7b6b5c006d68" />
+**【完成設定結果】：**
 
+<img alt="image" src="https://github.com/user-attachments/assets/3eb0e89f-743d-4614-a278-c8ddb40f541e" />
 
-5. 透過【重新部署】指令，重新啟動【小狼毫輸入法】。
+3. 透過【重新部署】指令，重新啟動【小狼毫輸入法】。
 
 <img alt="2025-10-04_14-51-21" src="https://github.com/user-attachments/assets/b20e640d-8e9e-42d9-aa8b-dd9fa30a1966" />
 
