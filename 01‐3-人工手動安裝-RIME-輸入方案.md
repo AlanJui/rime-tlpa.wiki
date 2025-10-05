@@ -46,7 +46,8 @@ patch:
     - { schema: bp_hong_im } # 閩拼方案輸入法
 ```
 
-<img  alt="2025-10-04_14-44-10" src="https://github.com/user-attachments/assets/b6382127-ab01-4ce3-8ea3-3689e9ad256e" />
+<img alt="image" src="https://github.com/user-attachments/assets/3e7da02d-b2b9-4e3b-8b2a-7b6b5c006d68" />
+
 
 5. 透過【重新部署】指令，重新啟動【小狼毫輸入法】。
 
