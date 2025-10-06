@@ -8,9 +8,22 @@
 RIME 輸入法作業平台，在不同之作業系統，各有不同之名稱。各作業系統
 適用之 RIME 輸入法彙整如下：
 
+- Windows 7/10/11: **小狼毫**
 - macOS：**鼠鬚管**
 - Ubuntu/Arch Linx (Gnome桌面): **ibus-rime** 、**fcitx-rime**
-- Windows 7/10/11: **小狼毫**
+
+# Windows 作業系統
+
+PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者適用。
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=9BlW2Swq7Q8">
+    <img 
+      src="https://img.youtube.com/vi/9BlW2Swq7Q8/0.jpg" 
+      alt="macOS安裝示範" 
+      style="width:100%;">
+  </a>
+</div>
 
 # macOS 作業系統
 
@@ -38,15 +51,3 @@ PC 電腦 ＋Linux 作業系統（Ubuntu / ArchLinux）使用者適用。
   </a>
 </div>
 
-# Windows 作業系統
-
-PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者適用。
-
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=9BlW2Swq7Q8">
-    <img 
-      src="https://img.youtube.com/vi/9BlW2Swq7Q8/0.jpg" 
-      alt="macOS安裝示範" 
-      style="width:100%;">
-  </a>
-</div>
