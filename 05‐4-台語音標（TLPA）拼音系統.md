@@ -8,5 +8,5 @@
 
 ## 韻母
 
-<img alt="image" src="https://github.com/user-attachments/assets/a3f69945-ae80-4809-9867-02ccf23e09b2" />
+<img alt="image" src="https://github.com/user-attachments/assets/963befa8-c2c4-4dd1-b841-63b737c4fce8" />
 
