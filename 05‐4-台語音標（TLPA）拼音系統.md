@@ -8,7 +8,7 @@
 
 ## 韻母
 
-<img alt="image" src="https://github.com/user-attachments/assets/963befa8-c2c4-4dd1-b841-63b737c4fce8" />
+<img alt="image" src="https://github.com/user-attachments/assets/9390b36f-e7ac-4935-8de7-ecdf4a0eaf64" />
 
 ## 聲調
 
