@@ -14,3 +14,6 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/de6afb97-12db-4cb2-a6a1-17f58d87de2f" />
 
+## 音節表
+
+<img alt="image" src="https://github.com/user-attachments/assets/76c9d417-ea07-4e99-8532-af495a556ec4" />
