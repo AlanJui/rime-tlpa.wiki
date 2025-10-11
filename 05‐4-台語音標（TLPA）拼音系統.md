@@ -10,3 +10,7 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/963befa8-c2c4-4dd1-b841-63b737c4fce8" />
 
+## 聲調
+
+<img alt="image" src="https://github.com/user-attachments/assets/de6afb97-12db-4cb2-a6a1-17f58d87de2f" />
+
