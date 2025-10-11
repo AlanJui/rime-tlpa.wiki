@@ -5,3 +5,8 @@
 ## 聲母
 
 <img alt="image" src="https://github.com/user-attachments/assets/b4f45438-aa61-450c-beb9-9d6b4a0bdcd8" />
+
+## 韻母
+
+<img alt="image" src="https://github.com/user-attachments/assets/a3f69945-ae80-4809-9867-02ccf23e09b2" />
+
