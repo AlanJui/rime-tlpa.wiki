@@ -8,7 +8,7 @@
 ## 二、下載小狼毫
 
 1. 開啟瀏覽器，進入小狼毫官方下載頁：
-   [Rime 官方下載頁 (GitHub Releases)](https://github.com/rime/weasel/releases)
+   [小狼毫下載網頁 (GitHub Releases)](https://github.com/rime/weasel/releases)
 
 ![下載小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Weasel_Install_001.png)
 
