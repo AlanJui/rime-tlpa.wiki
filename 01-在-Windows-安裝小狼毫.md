@@ -5,25 +5,25 @@
 
 ---
 
-## 二、下載安裝檔
+## 二、下載小狼毫
 
-1. 開啟瀏覽器，進入官方下載頁：
+1. 開啟瀏覽器，進入小狼毫官方下載頁：
    [Rime 官方下載頁 (GitHub Releases)](https://github.com/rime/weasel/releases)
 
 ![下載小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Weasel_Install_001.png)
 
 2. 找到最新版本，例如：
    `weasel-x.x.x-installer.exe`
-   （檔名中的 `x.x.x` 代表版本號）
+   （檔名中的 `x.x.x` 代表版本號，如：1.7.4）
 
 3. 點擊下載並存到電腦中（建議放在「下載」資料夾）。
 
 ---
 
-## 三、安裝步驟
+## 三、安裝小狼毫
 
 1. **執行安裝檔**
-   在下載的檔案上 **雙擊滑鼠左鍵**。
+   在下載的小狼毫安裝執行檔案上 **雙擊滑鼠左鍵**。
 
 ![下載小狼毫輸入法](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Weasel_Install_002.png)
 
