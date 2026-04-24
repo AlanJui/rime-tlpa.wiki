@@ -87,8 +87,8 @@
 
 1. 找到配置資料夾：
    預設路徑：
-   ```
-   %AppData%\Rime
+   ```powershell
+   ~\AppData\Roamming\Rime
    ```
 
 ![小狼毫設定檔目錄路徑](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Weasel_Install_007.png)
