@@ -6,7 +6,7 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 - macOS：**鼠鬚管**
 - Ubuntu/Arch Linx (Gnome桌面): **ibus-rime** 、**fcitx-rime**
 
-# Windows 作業系統
+## Windows 作業系統
 
 PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者適用。
 
@@ -19,7 +19,7 @@ PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者�
   </a>
 </div>
 
-# macOS 作業系統
+## macOS 作業系統
 
 蘋果電腦使用者適用。
 
@@ -32,7 +32,7 @@ PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者�
   </a>
 </div>
 
-# Linux 作業系統
+## Linux 作業系統
 
 PC 電腦 ＋Linux 作業系統（Ubuntu / ArchLinux）使用者適用。
 
@@ -44,4 +44,15 @@ PC 電腦 ＋Linux 作業系統（Ubuntu / ArchLinux）使用者適用。
       style="width:100%;">
   </a>
 </div>
+
+## 鍵盤按鍵
+
+### 【方音符號】按鍵配置
+
+<img alt="image" src="https://github.com/user-attachments/assets/68d8341b-ff9c-4959-b6f1-44aede712f58" />
+
+### 【台語注音二式】/【台羅拼音】按鍵配置
+
+<img alt="image" src="https://github.com/user-attachments/assets/7fef040f-3dc2-4117-a546-67b248437ad5" />
+
 
