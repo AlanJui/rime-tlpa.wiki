@@ -4,27 +4,36 @@
 
 ## （1）安裝 Fcitx5-RIME
 
-以下之操作，會在作業系統安裝 Fcitx 5 輸入及 Fcitx5 注音輸入法。
+以下之操作，會在作業系統安裝 Fcitx 5 輸入框線服務及 Fcitx5-RIME 注音輸入法。
 
 ```
 sudo apt update
 sudo apt install fcitx5 fcitx5-chewing fcitx5-config-qt kde-config-fcitx5 im-config -y
+# 另一種安裝方法
+# sudo apt install fcitx5-rime kde-config-fcitx5 fcitx5-frontend-gtk3 fcitx5-frontend-gtk4
 im-config -n fcitx5
 ```
 
 ## （2）啟用 Fcitx 5
 
-先【登出】作業系統，再【登入】，以便啟動 Fcitx 5 輸入框服務。
+先【登出】作業系統，再【登入】，以便啟動 Fcitx 5 輸入框架服務。
 
 1. 開啟 系統設定 → 鍵盤 → 虛擬鍵盤，選 Fcitx 5，按右下角之【套用】。
 
 <img width="800" alt="螢幕截圖_20260927_141539" src="https://github.com/user-attachments/assets/9a86bf3d-8abf-4458-906f-6a7eadb3e8d5" />
 
-2. 開啟 Fcitx 5 設定（或在系統匣右鍵「設定」）。
+2. 驗證 Fcitx 5 輸入框架服務已被啟用，且【中州韻】（RIME）輸入法也已可用。
 
-3. 按 +，取消「只顯示目前語言」，加入 Chewing（新酷音）。英文鍵盤留在清單裡。
+進入【系統設定】/【輸入法】設定畫面，查核【輸入法開啟】框內，確認有【中州韻】項目已顯示。
 
-4. 切換輸入法預設是 Ctrl+空白鍵。
+<img width="800" alt="螢幕截圖_20260927_143251-1" src="https://github.com/user-attachments/assets/66196908-2164-44b9-bb74-953dd5f02b1b" />
+
+3. 驗證安裝結果。
+
+按 `Ctrl+空白鍵` ，使用【輸入法切換鍵】進入【中州韻】輸入法。
+
+<img width="800" alt="螢幕截圖_20260927_204656" src="https://github.com/user-attachments/assets/7a7b3237-d802-4e2a-9812-21e8e991b198" />
+
 
 
 
