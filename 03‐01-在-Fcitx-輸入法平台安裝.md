@@ -72,7 +72,7 @@ mv config/default.custom.yaml ~/.local/share/fcitx5/rime
 
 2. 部署 RIME 。
 
-<img width="800" alt="螢幕截圖_20260927_210304" src="https://github.com/user-attachments/assets/e87314a1-7dad-4d41-b426-469d8c649fae" />
+<img width="800" alt="螢幕截圖_20260927_223711" src="https://github.com/user-attachments/assets/6be5da9a-77a3-43bb-844b-d45b8b98aed9" />
 
 3. 驗證結果。
 
