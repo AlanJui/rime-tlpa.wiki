@@ -59,7 +59,7 @@ wget https://github.com/AlanJui/rime-tlpa/releases/download/v0.2.0/rime-tlpa-all
 unzip rime-tlpa-all-v0.2.0.zip
 # 將套件包內含檔案，置入 iBus RIME 設定配置目錄
 mv lua/ *.lua *.yaml ~/.local/share/fcitx5/rime
-mv config/*.yaml ~/.local/share/fcitx5/rime
+mv config/default.custom.yaml ~/.local/share/fcitx5/rime
 ```
 
 ### 3.3 部署 RIME
