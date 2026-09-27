@@ -8,7 +8,7 @@
 
 ```
 sudo apt update
-sudo apt install fcitx5 fcitx5-rime fcitx5-chewing fcitx5-table fcitx5-config-qt kde-config-fcitx5 im-config -y
+sudo apt install fcitx5 fcitx5-rime fcitx5-chewing fcitx5-table-extra fcitx5-config-qt kde-config-fcitx5 im-config -y
 im-config -n fcitx5
 ```
 
@@ -26,7 +26,13 @@ im-config -n fcitx5
 
 <img width="800" alt="螢幕截圖_20260927_143251-1" src="https://github.com/user-attachments/assets/66196908-2164-44b9-bb74-953dd5f02b1b" />
 
-3. 驗證安裝結果。
+3. 上述操作若是未見【中州韻】項目，則需使用**右下角**的`【新增輸入法...】`指令，自行手動加入。
+
+<img width="800" alt="螢幕截圖_20260927_222422" src="https://github.com/user-attachments/assets/179fbf4d-ba10-46ef-9056-154c50cca2f6" />
+
+<img width="800" alt="螢幕截圖_20260927_222610" src="https://github.com/user-attachments/assets/3d8f31c5-1892-49d5-8b7e-8c4da9970308" />
+
+4. 驗證安裝結果。
 
 按 `Ctrl+空白鍵` ，使用【輸入法切換鍵】進入【中州韻】輸入法。
 
