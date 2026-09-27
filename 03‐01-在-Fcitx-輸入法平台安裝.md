@@ -1,7 +1,40 @@
-在 Ubuntu / LinuxMing / DeepIn / ArchLinux... 作業系統的 Fcitx(小企鵝) 輸入法平台安裝【中州韻】輸入法。
+# 在 Kubuntu 26.04 作業系統，安裝 Fcitx5-RIME 輸入法。
+
+在 Kubuntu 的 Plasma（Wayland）安裝輸入法框架，須使用 Fcitx 5 ，以它為中文輸入法，不要安裝舊版的 Fcitx 4。
+
+## （1）安裝 Fcitx5-RIME
+
+以下之操作，會在作業系統安裝 Fcitx 5 輸入及 Fcitx5 注音輸入法。
+
+```
+sudo apt update
+sudo apt install fcitx5 fcitx5-chewing fcitx5-config-qt kde-config-fcitx5 im-config -y
+im-config -n fcitx5
+```
+
+## （2）啟用 Fcitx 5
+
+先【登出】作業系統，再【登入】，以便啟動 Fcitx 5 輸入框服務。
+
+1. 開啟 系統設定 → 鍵盤 → 虛擬鍵盤，選 Fcitx 5，按右下角之【套用】。
+
+<img width="800" alt="螢幕截圖_20260927_141539" src="https://github.com/user-attachments/assets/9a86bf3d-8abf-4458-906f-6a7eadb3e8d5" />
+
+2. 開啟 Fcitx 5 設定（或在系統匣右鍵「設定」）。
+
+3. 按 +，取消「只顯示目前語言」，加入 Chewing（新酷音）。英文鍵盤留在清單裡。
+
+4. 切換輸入法預設是 Ctrl+空白鍵。
+
+
+
+
+
+
+
+# 在 Ubuntu / LinuxMint / DeepIn / ArchLinux... 作業系統的 Fcitx(小企鵝) 輸入法平台安裝【中州韻】輸入法。
 
 ## (1) 下載 rime-tlpa 輸入法
-
 
 ```
 mkdir ~/tmp && cd $_
