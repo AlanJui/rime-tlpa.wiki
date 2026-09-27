@@ -2,7 +2,7 @@
 
 在 Kubuntu 的 Plasma（Wayland）安裝輸入法框架，須使用 Fcitx 5 ，以它為中文輸入法，不要安裝舊版的 Fcitx 4。
 
-## （1）安裝 Fcitx5-RIME
+## （1）安裝 Fcitx 5 輸入框架及 Fcitx5-RIME 輸入法
 
 以下之操作，會在作業系統安裝 Fcitx 5 輸入框線服務及 Fcitx5-RIME 注音輸入法。
 
@@ -34,73 +34,44 @@ im-config -n fcitx5
 
 <img width="800" alt="螢幕截圖_20260927_204656" src="https://github.com/user-attachments/assets/7a7b3237-d802-4e2a-9812-21e8e991b198" />
 
+## （3）安裝 rime-tlpa 輸入方案
 
+### 3.1 下載 rime-tlpa 輸入方案套件包
 
-
-
-
-
-
-# 在 Ubuntu / LinuxMint / DeepIn / ArchLinux... 作業系統的 Fcitx(小企鵝) 輸入法平台安裝【中州韻】輸入法。
-
-## (1) 下載 rime-tlpa 輸入法
-
-```
+```bash
+# 建置及進入工作目錄
 mkdir ~/tmp && cd $_
-git clone https://github.com/AlanJui/rime-tlpa.git
-cd rime-tlpa
+# 下載輸入方案套件包
+wget https://github.com/AlanJui/rime-tlpa/releases/download/v0.2.0/rime-tlpa-all-v0.2.0.zip
+```
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f3762c98-18a7-4b57-8e7b-86695ff9a9f9" />
+
+### 3.2 安裝輸入法
+
+將【**輸入方案套件包**】之各檔案，複製到 Fcitx-RIME 的【**設定配置目錄**】： `~/.local/share/fcitx5/rime` 。
+
+```
+# 將套件包解壓縮
+unzip rime-tlpa-all-v0.2.0.zip
+# 將套件包內含檔案，置入 iBus RIME 設定配置目錄
+mv lua/ *.lua *.yaml ~/.local/share/fcitx5/rime
+mv config/*.yaml ~/.local/share/fcitx5/rime
 ```
 
-## (2) 安裝輸入法
+### 3.3 部署 RIME
 
-將 rime-tlpa 使用的輸入法設定檔，安裝到 Fcitx 輸入法平台的預設目錄路徑： `/usr/share/rime-data/default.yaml` 。
+輸入方案套件包的檔案已置入【設定配置目錄】之後，尚需執行 RIME 之【**部署**】指令， rime-tlpa 輸入方案方能正式啟用。
 
-```
-sudo cp *.yaml /usr/share/rime-data 
-```
+1. 切換到 RIME 。
 
-## (3) 啟用 rime-tlpa 輸入法
+<img width="800" alt="螢幕截圖_20260927_210148" src="https://github.com/user-attachments/assets/c27801e5-c955-45b1-8dca-aff66e92b903" />
 
-變更 RIME 輸入法平台的設定，以便啟用 rime-tlpa 輸入法。RIME 輸入法平台的設定檔，存放於目錄路徑： /usr/share/rime-data/default.yaml 。
+2. 部署 RIME 。
 
-```shell
-sudo vim /usr/share/rime-data/default.yaml .
-```
+<img width="800" alt="螢幕截圖_20260927_210304" src="https://github.com/user-attachments/assets/e87314a1-7dad-4d41-b426-469d8c649fae" />
 
-設定檔的變更結果如下：
+3. 驗證結果。
 
-```shell
-# Rime default settings
-# encoding: utf-8
+按下【**F4**】按鍵，若顯示【**方案選單**】，並能看見 rime-tlpa 之輸入方案名稱，則可證實安裝過程無誤，且 rime-tlpa 輸入方案已能開始使用。此時可再按【向下】或【向上】游標移動鍵，選用一個輸入方案，如：`十八音【方音符號】`，最後按下【Enter】鍵，決定選用此輸入方案。
 
-config_version: '0.40'
-
-schema_list:
-   - {schema: tlpa_peh_ue}               # 河洛白話（使用TLPA拼音輸入）
-    - {schema: tlpa_peh_ue_cu_im}       # 河洛白話注音（使用拼音輸入，顯示注音符號標讀音）
-    - {schema: tlpa_peh_ue_hong_im}     # 河洛白話方音（使用拼音輸入，顯示方音符號標讀音）
-    - {schema: tlpa_peh_ue_cap_peh_im}  # 河洛白話十八音（使用拼音輸入，顯示十八音標讀音）
-    #------------------------------------
-    - {schema: tlpa_cu_im}          # 河洛注音
-    - {schema: tlpa_holok_piau_im}  # 河洛標音（用注音符號標注音）
-    - {schema: tlpa_hong_im}        # 河洛方音
-    #------------------------------------
-    - {schema: tlpa_sip_ngoo_im}    # 河洛十五音（使用雅俗通十五音韻書）
-    - {schema: tlpa_kong_un}        # 河洛廣韻
-    - {schema: tlpa_hong_im_kb}     # 方音按鍵練習
-    #------------------------------------
-
-patch:
-  "style/font_face": "Iansui 094, Noto Sans CJK TC"
-  "style/font_point": 28
-  "style/horizontal": false
-
-switcher:
-  ......
-```
-
-## (4) 重新啟動 RIME 平台
-
-重新啟動 RIME 輸入法平台，以便 RIME 設定檔的變更能夠立即生效，以便啟用 rime-tlpa 輸入法。
-
-![Restart Fcitx 5](https://github.com/AlanJui/rime-tlpa/blob/main/docs/static/img/Fcitx_Restart.png)
+<img width="800" alt="螢幕截圖_20260927_210532" src="https://github.com/user-attachments/assets/0190391c-9a52-4a56-b1df-1b6482f8279d" />
