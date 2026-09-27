@@ -4,13 +4,11 @@
 
 ## （1）安裝 Fcitx 5 輸入框架及 Fcitx5-RIME 輸入法
 
-以下之操作，會在作業系統安裝 Fcitx 5 輸入框線服務及 Fcitx5-RIME 注音輸入法。
+以下之操作，會在作業系統安裝 Fcitx 5 輸入框線服務及 Fcitx5-RIME 新酷音輸入法。
 
 ```
 sudo apt update
-sudo apt install fcitx5 fcitx5-chewing fcitx5-config-qt kde-config-fcitx5 im-config -y
-# 另一種安裝方法
-# sudo apt install fcitx5-rime kde-config-fcitx5 fcitx5-frontend-gtk3 fcitx5-frontend-gtk4
+sudo apt install fcitx5 fcitx5-rime fcitx5-chewing fcitx5-table fcitx5-config-qt kde-config-fcitx5 im-config -y
 im-config -n fcitx5
 ```
 
@@ -32,7 +30,7 @@ im-config -n fcitx5
 
 按 `Ctrl+空白鍵` ，使用【輸入法切換鍵】進入【中州韻】輸入法。
 
-<img width="800" alt="螢幕截圖_20260927_204656" src="https://github.com/user-attachments/assets/7a7b3237-d802-4e2a-9812-21e8e991b198" />
+<img width="800" alt="螢幕截圖_20260927_221102" src="https://github.com/user-attachments/assets/103b8b82-7ef9-4c2d-9a2f-922bf21db0fc" />
 
 ## （3）安裝 rime-tlpa 輸入方案
 
