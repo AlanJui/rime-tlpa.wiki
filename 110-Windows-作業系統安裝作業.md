@@ -1,0 +1,1 @@
+說明 Windows 作業系統下之中州韻（RIME）輸入框架安裝，及 rime-tlpa 輸入方案安裝。
