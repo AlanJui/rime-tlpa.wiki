@@ -6,44 +6,11 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 - macOS：**鼠鬚管**
 - Ubuntu/Arch Linx (Gnome桌面): **ibus-rime** 、**fcitx-rime**
 
-## Windows 作業系統
+## 安裝指引
 
-PC 電腦 ＋Windows 作業系統(Windows 7 / Windows 10 / Windows 11)使用者適用。
-
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=9BlW2Swq7Q8">
-    <img 
-      src="https://img.youtube.com/vi/9BlW2Swq7Q8/0.jpg" 
-      alt="macOS安裝示範" 
-      style="width:100%;">
-  </a>
-</div>
-
-## macOS 作業系統
-
-蘋果電腦使用者適用。
-
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=5I3pmpus-M4">
-    <img 
-      src="https://img.youtube.com/vi/5I3pmpus-M4/0.jpg" 
-      alt="macOS安裝示範" 
-      style="width:100%;">
-  </a>
-</div>
-
-## Linux 作業系統
-
-PC 電腦 ＋Linux 作業系統（Ubuntu / ArchLinux）使用者適用。
-
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=uGjihgdtGzQ">
-    <img 
-      src="https://img.youtube.com/vi/uGjihgdtGzQ/0.jpg" 
-      alt="macOS安裝示範" 
-      style="width:100%;">
-  </a>
-</div>
+- Windows 作業系統
+- macOS 作業系統
+- Linux 作業系統
 
 ## 鍵盤按鍵
 
