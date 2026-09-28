@@ -6,20 +6,14 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 - macOS：**鼠鬚管**
 - Ubuntu/Arch Linx (Gnome桌面): **ibus-rime** 、**fcitx-rime**
 
-## 安裝指引
+## 100 安裝指引
 
 - Windows 作業系統
 - macOS 作業系統
 - Linux 作業系統
 
-## 鍵盤按鍵
+## 200 操作指引
 
-### 【方音符號】按鍵配置
-
-<img alt="image" src="https://github.com/user-attachments/assets/68d8341b-ff9c-4959-b6f1-44aede712f58" />
-
-### 【台語注音二式】/【台羅拼音】按鍵配置
-
-<img alt="image" src="https://github.com/user-attachments/assets/7fef040f-3dc2-4117-a546-67b248437ad5" />
-
-
+- 鍵盤按鍵
+  - 拼音字母輸入鍵盤
+  - 方音符號輸入鍵盤
