@@ -21,7 +21,9 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ## 300 漢字標音
 
 <div align="center">
+
 **《彙集雅俗通十五音》初學入門指引**
+
   <a href="https://youtu.be/eJC1JAA8KSE">
     <img 
       src="https://img.youtube.com/vi/eJC1JAA8KSE/0.jpg" 
@@ -32,7 +34,9 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 ---
 <div align="center">
+
 **閩語輸入法【為漢字標讀音】**
+
   <a href="https://youtu.be/pU-KWZRvZXI">
     <img 
       src="https://img.youtube.com/vi/pU-KWZRvZXI/0.jpg" 
@@ -40,7 +44,6 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
       style="width:100%;">
   </a>
 </div>
-[pU-KWZRvZXI](https://youtu.be/pU-KWZRvZXI)
 
 ## 400 打字練習
 
