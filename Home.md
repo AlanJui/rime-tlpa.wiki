@@ -3,12 +3,12 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 適用之 RIME 輸入法，其軟體名稱條列如下：
 
 - Windows 7/10/11: **小狼毫**
-- macOS：**鼠鬚管**
 - Ubuntu/Arch Linx (Gnome桌面): **ibus-rime** 、**fcitx-rime**
+- macOS：**鼠鬚管**
 
 ## 100 安裝指引
 
-- Windows 作業系統
+- [Windows 作業系統](https://github.com/AlanJui/rime-tlpa/wiki/110-Windows-%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D%E4%BD%9C%E6%A5%AD)
 - macOS 作業系統
 - Linux 作業系統
 
