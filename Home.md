@@ -22,4 +22,33 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 ## 400 打字練習
 
+## 500 介紹影片
+
+<div align="center">
+
+**十八音【台羅拼音】輸入法簡介**
+
+  <a href="https://youtu.be/rN3voI5CcrI">
+    <img 
+      src="https://img.youtube.com/vi/rN3voI5CcrI/0.jpg" 
+      alt="十八音【台羅拼音】輸入法簡介" 
+      style="width:100%;">
+  </a>
+</div>
+
+<div align="center">
+
+**【十八音輸入方案變調操作】**
+
+  <a href="https://youtu.be/4SKoJ3gi0L8">
+    <img 
+      src="https://img.youtube.com/vi/4SKoJ3gi0L8/0.jpg" 
+      alt="【十八音輸入方案變調操作】" 
+      style="width:100%;">
+  </a>
+
+</div>
+
+
+
 
