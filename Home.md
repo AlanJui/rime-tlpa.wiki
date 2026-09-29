@@ -76,7 +76,9 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ---
 
 <div align="center">
+
 **【十八音輸入方案變調操作】**
+
   <a href="https://youtu.be/4SKoJ3gi0L8">
     <img 
       src="https://img.youtube.com/vi/4SKoJ3gi0L8/0.jpg" 
@@ -88,7 +90,9 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ---
 
 <div align="center">
+
 **《十五音輸入法簡介》**
+
   <a href="https://youtu.be/1bPTNSlruCk">
     <img 
       src="https://img.youtube.com/vi/1bPTNSlruCk/0.jpg" 
@@ -96,7 +100,3 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
       style="width:100%;">
   </a>
 </div>
-
-
-
-
