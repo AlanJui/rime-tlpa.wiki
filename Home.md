@@ -16,14 +16,6 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 [操作指引文件](https://github.com/AlanJui/rime-tlpa/wiki/200-%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95)
 
-### 注音類輸入鍵盤
-
-輸入方案以【[方音符號](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%96%B9%E9%9F%B3%E7%AC%A6%E8%99%9F)】作為【聲母】、【韻母】及【音調】之【按鍵】標準。
-
-【**按鍵配置**】
-
-![方音符號鍵盤](https://github.com/AlanJui/rime-tlpa/raw/develop/docs/static/img/hong_im_gian_buann.png)
-
 ### 拼音類輸入鍵盤
 
 輸入方案以【拼音字母】，作為【聲母】、【韻母】及【音調】之【按鍵】標準。如：台羅拼音、台語音標、台語注音二式、白話字、閩拼方案。
@@ -31,6 +23,15 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 【**按鍵配置**】
 
 ![聲調鍵盤](https://github.com/AlanJui/rime-tlpa/raw/develop/docs/static/img/ping_im_gian_buann.png)
+
+
+### 注音類輸入鍵盤
+
+輸入方案以【[方音符號](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%96%B9%E9%9F%B3%E7%AC%A6%E8%99%9F)】作為【聲母】、【韻母】及【音調】之【按鍵】標準。
+
+【**按鍵配置**】
+
+![方音符號鍵盤](https://github.com/AlanJui/rime-tlpa/raw/develop/docs/static/img/hong_im_gian_buann.png)
 
 
 ## 300 漢字標音
