@@ -36,6 +36,8 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 ## 300 漢字標音
 
+[漢字標音文件](https://github.com/AlanJui/rime-tlpa/wiki/300-%E6%BC%A2%E5%AD%97%E6%A8%99%E9%9F%B3)
+
 <div align="center">
 
 **《彙集雅俗通十五音》初學入門指引**
@@ -62,6 +64,8 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 </div>
 
 ## 400 打字練習
+
+[打字練習文件](https://github.com/AlanJui/rime-tlpa/wiki/400-%E6%89%93%E5%AD%97%E7%B7%B4%E7%BF%92)
 
 <div align="center">
 
