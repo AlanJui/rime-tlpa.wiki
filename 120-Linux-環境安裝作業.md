@@ -2,7 +2,7 @@ Linux 作業系統（Ubuntu / Kubuntu / ArchLinux）使用者適用。
 
 ## 安裝中州韻（RIME）
 
-Linux 安裝中州韻作業程序
+安裝 Linux 中州韻作業程序
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=uGjihgdtGzQ">
