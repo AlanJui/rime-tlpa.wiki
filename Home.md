@@ -48,7 +48,9 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ## 400 打字練習
 
 <div align="center">
+
 **十五音呼音練習【涼州詞】**
+
   <a href="https://youtu.be/31nuVMwD6bA">
     <img 
       src="https://img.youtube.com/vi/31nuVMwD6bA/0.jpg" 
