@@ -20,7 +20,39 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 ## 300 漢字標音
 
+<div align="center">
+**《彙集雅俗通十五音》初學入門指引**
+  <a href="https://youtu.be/eJC1JAA8KSE">
+    <img 
+      src="https://img.youtube.com/vi/eJC1JAA8KSE/0.jpg" 
+      alt="《彙集雅俗通十五音》初學入門指引" 
+      style="width:100%;">
+  </a>
+</div>
+
+---
+<div align="center">
+**閩語輸入法【為漢字標讀音】**
+  <a href="https://youtu.be/pU-KWZRvZXI">
+    <img 
+      src="https://img.youtube.com/vi/pU-KWZRvZXI/0.jpg" 
+      alt="閩語輸入法【為漢字標讀音】" 
+      style="width:100%;">
+  </a>
+</div>
+[pU-KWZRvZXI](https://youtu.be/pU-KWZRvZXI)
+
 ## 400 打字練習
+
+<div align="center">
+**十五音呼音練習【涼州詞】**
+  <a href="https://youtu.be/31nuVMwD6bA">
+    <img 
+      src="https://img.youtube.com/vi/31nuVMwD6bA/0.jpg" 
+      alt="十五音呼音練習【涼州詞】" 
+      style="width:100%;">
+  </a>
+</div>
 
 ## 500 介紹影片
 
@@ -39,16 +71,25 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ---
 
 <div align="center">
-
 **【十八音輸入方案變調操作】**
-
   <a href="https://youtu.be/4SKoJ3gi0L8">
     <img 
       src="https://img.youtube.com/vi/4SKoJ3gi0L8/0.jpg" 
       alt="【十八音輸入方案變調操作】" 
       style="width:100%;">
   </a>
+</div>
 
+---
+
+<div align="center">
+**《十五音輸入法簡介》**
+  <a href="https://youtu.be/1bPTNSlruCk">
+    <img 
+      src="https://img.youtube.com/vi/1bPTNSlruCk/0.jpg" 
+      alt="《十五音輸入法簡介》" 
+      style="width:100%;">
+  </a>
 </div>
 
 
