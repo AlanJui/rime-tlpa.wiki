@@ -9,8 +9,8 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 ## 100 安裝指引
 
 - [Windows 作業系統](https://github.com/AlanJui/rime-tlpa/wiki/110-Windows-%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D%E4%BD%9C%E6%A5%AD)
-- macOS 作業系統
-- Linux 作業系統
+- [Linux 作業系統](https://github.com/AlanJui/rime-tlpa/wiki/120-Linux-%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D%E4%BD%9C%E6%A5%AD)
+- [macOS 作業系統](https://github.com/AlanJui/rime-tlpa/wiki/130-macOS-%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D%E4%BD%9C%E6%A5%AD)
 
 ## 200 操作指引
 
