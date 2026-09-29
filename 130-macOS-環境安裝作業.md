@@ -1,8 +1,8 @@
-# macOS 安裝鼠鬚管作業程序
-
 蘋果電腦使用者適用。
 
 ## 安裝中州韻（RIME）
+
+macOS 安裝鼠鬚管作業程序
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=5I3pmpus-M4">
