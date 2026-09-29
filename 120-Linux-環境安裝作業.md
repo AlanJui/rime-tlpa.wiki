@@ -1,8 +1,8 @@
-# Linux 安裝中州韻作業程序
-
-PC 電腦 ＋Linux 作業系統（Ubuntu / Kubuntu / ArchLinux）使用者適用。
+Linux 作業系統（Ubuntu / Kubuntu / ArchLinux）使用者適用。
 
 ## 安裝中州韻（RIME）
+
+Linux 安裝中州韻作業程序
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=uGjihgdtGzQ">
