@@ -139,6 +139,20 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
 
 <div align="center">
 
+**《閩語輸入法【為漢字標讀音】》**
+
+  <a href="https://youtu.be/pU-KWZRvZXI">
+    <img 
+      src="https://img.youtube.com/vi/pU-KWZRvZXI/0.jpg" 
+      alt="《閩語輸入法【為漢字標讀音】》" 
+      style="width:100%;">
+  </a>
+</div>
+
+---
+
+<div align="center">
+
 **《閩南話漢字輸入法 RIME-TLPA》**
 
   <a href="https://youtu.be/hwf-q-2GprE">
