@@ -120,3 +120,17 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
       style="width:100%;">
   </a>
 </div>
+
+---
+
+<div align="center">
+
+**《RIME十五音輸入方案》**
+
+  <a href="https://youtu.be/3zdcGy7sxjA">
+    <img 
+      src="https://img.youtube.com/vi/3zdcGy7sxjA/0.jpg" 
+      alt="《RIME十五音輸入方案》" 
+      style="width:100%;">
+  </a>
+</div>
