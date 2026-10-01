@@ -134,3 +134,17 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
       style="width:100%;">
   </a>
 </div>
+
+---
+
+<div align="center">
+
+**《閩南話漢字輸入法 RIME-TLPA》**
+
+  <a href="https://youtu.be/hwf-q-2GprE">
+    <img 
+      src="https://img.youtube.com/vi/hwf-q-2GprE/0.jpg" 
+      alt="《閩南話漢字輸入法 RIME-TLPA》" 
+      style="width:100%;">
+  </a>
+</div>
