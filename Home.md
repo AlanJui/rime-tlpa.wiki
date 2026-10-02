@@ -162,3 +162,17 @@ RIME 支援多種不同之作業系統，因此 RIME 輸入方案，天生帶有
       style="width:100%;">
   </a>
 </div>
+
+---
+
+<div align="center">
+
+**《狼毫輸入法之方案設定路徑》**
+
+  <a href="https://youtu.be/6V6Rpyqq3E0">
+    <img 
+      src="https://img.youtube.com/vi/6V6Rpyqq3E0/0.jpg" 
+      alt="《狼毫輸入法之方案設定路徑》" 
+      style="width:100%;">
+  </a>
+</div>
